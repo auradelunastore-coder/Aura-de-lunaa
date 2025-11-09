@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Aura de Luna - Detalles que iluminan</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Georgia', serif;
+      background: #f5f1eb;
+      color: #5a554e;
+      line-height: 1.6;
+    }
+    header {
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #f5f1eb;
+      border-bottom: 1px solid #ddd;
+    }
+    header h1 {
+      font-size: 24px;
+      letter-spacing: 1px;
+    }
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #5a554e;
+      font-size: 15px;
+    }
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      background: #efe9e2;
+    }
+    .hero h2 {
+      font-size: 38px;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 18px;
+      max-width: 600px;
+      margin: auto;
+    }
+    .section {
+      padding: 60px 40px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .section h3 {
+      text-align: center;
+      font-size: 28px;
+      margin-bottom: 40px;
+    }
+    .brands {
+      display: grid;
+      gap: 25px;
+    }
+    .brand-card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #ddd;
+    }
+    .brand-card h4 {
+      margin-top: 0;
+    }
+    .cta-box {
+      background: white;
+      padding: 30px 20px;
+      border-radius: 12px;
+      border: 1px solid #d8d1c8;
+      text-align: center;
+    }
+    form {
+      margin-top: 25px;
+      display: grid;
+      gap: 15px;
+    }
+    input, textarea {
+      padding: 10px;
+      border: 1px solid #c9c3bc;
+      border-radius: 6px;
+      background: #fbf8f5;
+      font-family: inherit;
+    }
+    button {
+      background: #d6c9b8;
+      border: none;
+      padding: 12px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      padding: 30px;
+      font-size: 14px;
+      background: #efe9e2;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Aura de Luna</h1>
+  <nav>
+    <a href="#tienda">Tienda</a>
+    <a href="#colaboraciones">Colaboraciones</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Detalles que iluminan</h2>
+  <p>Un espacio donde la artesanía se encuentra con la calidez y el alma de los objetos hechos con intención. Trabajamos desde hace tiempo con producción local y proyectos independientes que crecen junto a nosotras.</p>
+</section>
+
+<section id="colaboraciones" class="section">
+  <h3>Marcas que ya brillan con nosotras</h3>
+  <div class="brands">
+    <div class="brand-card">
+      <h4>Huellitas Compartidas</h4>
+      <p>Casas artesanales para perros, hechas con amor y materiales cálidos.</p>
+    </div>
+    <div class="brand-card">
+      <h4>Quique Tecno</h4>
+      <p>Tecnología, perfumes e indumentaria seleccionada con estilo y energía única.</p>
+    </div>
+    <div class="brand-card">
+      <h4>La Madera del 10</h4>
+      <p>Trabajos en madera y herrería con carácter, fuerza y nobleza.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" class="section">
+  <h3>¿Querés formar parte de Aura de Luna?</h3>
+  <div class="cta-box">
+    <p>Si creás artesanías o productos locales y sentís que tu trabajo tiene alma, historia y amor, te invitamos a compartirlo con nosotras. Nos encanta colaborar con proyectos que iluminan y suman al crecimiento colectivo.</p>
+
+    <p><strong>Si querés unirte a nuestra familia artesanal:</strong></p>
+
+    <form action="mailto:auradeluna.store@gmail.com" method="post" enctype="text/plain">
+      <input type="text" name="Nombre" placeholder="Tu nombre" required />
+      <input type="text" name="Producto" placeholder="Qué creás o vendés" required />
+      <textarea name="Mensaje" rows="4" placeholder="Contanos sobre tu proyecto"></textarea>
+      <button type="submit">Enviar propuesta</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  Aura de Luna · Hecho con calma, intención y luz · 2025
+</footer>
+
+</body>
+</html>
